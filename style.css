@@ -1,0 +1,81 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: rgb(164, 163, 162);
+}
+.tous {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px; 
+}
+
+.par{
+    display: grid;
+    grid-template-columns: auto auto;
+
+}
+.par span{
+  font-weight: normal;
+}
+.par img{
+  width: 100px;
+  height:  200px;
+  border-radius: 50%;
+  
+ 
+}
+.un { 
+  background-color: blueviolet;
+  color: white;
+  grid-column: 1 / span 2; 
+  grid-row: 1;
+}
+
+.deux { 
+  background-color: gray;
+  color: white;
+  grid-column: 3;
+  grid-row: 1;
+}
+
+.trois { 
+  background-color: white;
+  color: rgb(64, 61, 61);
+  grid-column: 4;
+  grid-row: 1 / span 2; 
+}
+.trois .para p{
+  font-size: 20px;
+}
+.quatre { 
+  background-color: white;
+  color:  rgb(64, 61, 61);
+  grid-column: 1;
+  grid-row: 2;
+}
+
+.cinq {
+  background-color: rgb(14, 14, 44); 
+  color: white;
+  grid-column: 2 / span 2; 
+  grid-row: 2;
+}
+.tous img {
+  
+  width: 100%;
+  border-radius: 12px; 
+}
+
+@media (max-width: 700px) {
+  .tous {
+    grid-template-columns: 1fr; 
+  }
+
+  .un,
+  .deux,
+  .trois,
+  .quatre,
+  .cinq {
+    grid-column: 1; 
+    grid-row: auto; 
+  }
+}
